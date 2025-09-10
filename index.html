@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Profile Card</title>
+    <style>
+      body {
+        margin: 0;
+        background: #0e1424;
+        color: #e9eef6;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      }
+
+      main {
+        min-height: 100vh;       /* full height of screen */
+        display: grid;           /* grid layout */
+        place-items: center;     /* center card both ways */
+      }
+
+      section {
+        background: #131b33;     /* dark card background */
+        padding: 28px;           /* space inside card */
+        border-radius: 16px;     /* rounded corners */
+        box-shadow: 0 12px 38px rgba(0,0,0,0.35); /* soft shadow */
+        text-align: center;      /* center text inside */
+        max-width: 420px;        /* limit width */
+      }
+
+      section > img {
+        width: 120px;            /* consistent size */
+        height: 120px;
+        border-radius: 50%;      /* makes it a circle */
+        object-fit: cover;       /* crop if not square */
+        display: block;          /* remove inline gap */
+        margin: 0 auto 16px;     /* center + space below */
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        line-height: 1.2;
+        margin: 0 0 8px 0;
+      }
+
+      .title {
+        margin: 0 0 16px 0;
+        color: #aab4c8;          /* lighter gray to look secondary */
+      }
+
+      .bio {
+        margin: 0 0 20px 0;
+        line-height: 1.6;
+        color: #d7deea;          /* softer light color */
+      }
+      nav {
+        display: flex; 
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      nav a {
+        text-decoration: none; 
+        color: #eef3fb;
+        border: 1px solid rgba(255,255,255,0.18);
+        padding: 10px 14px;
+        border-radius: 999px;
+        transition: transform 120ms ease,
+        background 120ms ease,
+        border-color 120ms ease;
+      }
+      na a:hover
+      nav a:focus-visibile {
+        background: rgba(255,255,255,0.08);
+        background-color: rgba(255,255,255,0.35);
+        transform: translateY(-1px);
+        outline: nonse;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <img src="avatar.jpg" alt="Headshot of Fahim El-Amin" />
+
+        <h1>Fahim El-Amin</h1>
+        <p class="title">Intern &bull; Cybersecurity</p> 
+
+        <p class="bio">
+          Cyber Security Student interning at Digit Nomadic Solutions. I love to solve problems and increase my knowledge. Very excited to see where this jounrey takes me!
+        </p>
+
+        <nav>
+          <a href="https://www.linkedin.com/in/fahim-el-amin-9286a8288/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://github.com/fahimibnluqman/fahimibnluqman" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </nav>
+      </section>
+    </main>
+  </body>
+</html>
